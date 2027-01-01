@@ -1,5 +1,7 @@
 # AI Workroot
 
+> **Status:** AI Workroot is not actively maintained. The code stays open, and you are welcome to use it or take it over. For everyday personal work, see [WorkDesk-MD](https://github.com/ai-workroot/workdesk-md), a much simpler redesign of the same idea.
+
 AI Workroot is a personal, local-first Workroot for individuals.
 
 It gives each person a clean, private, user-owned place where AI agents can understand context, continue progress, and help manage meaningful work over time without tying that continuity to any single AI tool.
